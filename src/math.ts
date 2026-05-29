@@ -1,5 +1,6 @@
 export function add(a: number, b: number): number {
-  // Intentional bug for HealX demo
+  // Intentional bug for HealX demo 
+  //rational reitterator
   return a - b;
 }
 
