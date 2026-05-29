@@ -1,7 +1,5 @@
 export function add(a: number, b: number): number {
-  // Intentional bug for HealX demo 
-  //rational reitterator
-  return a - b;
+  return a + b;
 }
 
 export function divide(a: number, b: number): number {
